@@ -1,3 +1,5 @@
+# Introduction
+
 Dot is a minimal CI system that is local first. It uses docker to run jobs defined in `dot.yml` file.
 
 The `dot.yml` file mainly has 2 sections:
